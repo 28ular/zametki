@@ -1,0 +1,18 @@
+[
+  {
+    "id": "1",
+    "title": "Сделать домашку по JS",
+    "description": "Разобраться с массивами и методами map/filter",
+    "completed": false,
+    "deadline": "2026-05-05",
+    "priority": "medium"
+  },
+  {
+    "id": "2",
+    "title": "Сделать макет Todo сайта",
+    "description": "Нарисовать UI: input, список задач, кнопки delete/complete",
+    "completed": false,
+    "deadline": "2026-05-04",
+    "priority": "high"
+  }
+]
